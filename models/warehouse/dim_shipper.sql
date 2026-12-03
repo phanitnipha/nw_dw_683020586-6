@@ -24,7 +24,7 @@ union all
 
 select
     0 as shipper_key,
-    0 as shipper_id,
+    cast(null as integer) as shipper_id,
     'Unknown' as shipper_company,
     cast(null as varchar) as city,
     cast(null as varchar) as state_province,
