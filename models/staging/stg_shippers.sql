@@ -1,6 +1,6 @@
 select
-    id      as shippers_id,
-    company as shippers_company,
+    id      as shipper_id,
+    company as shipper_company,
     city,
     state_province,
     country_region
